@@ -30,7 +30,7 @@ export default function GoogleButton({ onDone }) {
             } catch (e) { toast.error(e.message); }
           },
         });
-        window.google.accounts.id.renderButton(ref.current, { theme: "outline", size: "large", shape: "pill", width: 320, text: "continue_with" });
+        window.google.accounts.id.renderButton(ref.current, { theme: "outline", size: "medium", shape: "pill", width: 320, text: "continue_with" });
       } catch { setFailed(true); }
     };
     timer = setTimeout(() => { if (!window.google?.accounts?.id) setFailed(true); }, 8000);
