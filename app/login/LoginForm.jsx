@@ -12,7 +12,9 @@ import { dashboardPath } from "@/lib/utils";
 
 export default function LoginForm() {
   const router = useRouter();
-  const next = useSearchParams().get("next");
+  const sp = useSearchParams();
+  const next = sp.get("next");
+  const googleError = sp.get("error");
   const { user, signIn } = useAuth();
   const [form, setForm] = useState({ email: "", password: "" });
   const [errors, setErrors] = useState({});
@@ -20,6 +22,7 @@ export default function LoginForm() {
   const [busy, setBusy] = useState(false);
 
   useEffect(() => { if (user) router.replace(next || dashboardPath(user.role)); }, [user, next, router]);
+  useEffect(() => { if (googleError) toast.error("Google sign-in failed. Please try again."); }, [googleError]);
 
   const go = (u) => router.replace(next || dashboardPath(u.role));
   const submit = async (e) => {

@@ -1,7 +1,7 @@
 "use client";
 import { createContext, useCallback, useContext, useEffect, useState } from "react";
 import { toast } from "sonner";
-import { api, getToken, setToken } from "@/lib/api";
+import { api, setToken } from "@/lib/api";
 
 const Ctx = createContext(null);
 export const useAuth = () => useContext(Ctx);
@@ -12,7 +12,6 @@ export default function AuthProvider({ children }) {
   const [loading, setLoading] = useState(true);
 
   const refresh = useCallback(async () => {
-    if (!getToken()) { setUser(null); setProfile(null); setLoading(false); return; }
     try {
       const d = await api("/api/auth/me");
       setUser(d.user); setProfile(d.profile || null);

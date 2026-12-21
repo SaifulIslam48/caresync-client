@@ -19,6 +19,8 @@ export default function GoogleButton({ onDone }) {
       try {
         window.google.accounts.id.initialize({
           client_id: clientId,
+          ux_mode: "redirect",
+          login_uri: `${window.location.origin}/auth/google-callback`,
           callback: async ({ credential }) => {
             try {
               const d = await api("/api/auth/google", { method: "POST", body: { credential } });
