@@ -7,6 +7,7 @@ import Footer from "@/components/Footer";
 export const metadata = {
   title: { default: "CareSync | Care, scheduled", template: "%s | CareSync" },
   description: "Find verified specialists, see guaranteed slots, pay securely and book in-person or video consultations in minutes.",
+  icons: { icon: "/logo-icon.svg" },
 };
 
 const themeScript = `try{var t=localStorage.getItem('caresync_theme');if(!t){t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.dataset.theme=t}catch(e){}`;
