@@ -6,13 +6,6 @@
 - **Server repo:** https://github.com/SaifulIslam48/caresync-server
 - **Client repo:** add your public GitHub link here
 
-## Test credentials
-| Role | Email | Password |
-|---|---|---|
-| Admin | admin@caresync.com | Admin@1234 |
-| Doctor (Operator) | doctor@caresync.com | Doctor@1234 |
-| Patient | patient@caresync.com | Patient@1234 |
-
 ## Key features
 - Animated hero slider with specialist search, department cards, featured doctors from MongoDB, how-it-works, trust metrics and testimonial slider
 - Doctor catalog with compound filters (department, fee range, city, mode), sorting and server-side pagination
