@@ -4,7 +4,7 @@
 
 - **Live site:** https://caresync-health.vercel.app
 - **Server repo:** https://github.com/SaifulIslam48/caresync-server
-- **Client repo:** add your public GitHub link here
+- **Client repo:** https://caresync-client-topaz.vercel.app
 
 ## Key features
 - Animated hero slider with specialist search, department cards, featured doctors from MongoDB, how-it-works, trust metrics and testimonial slider
@@ -31,7 +31,7 @@ Start the server repo first (`npm run seed && npm run dev`, runs on port 5000).
 |---|---|
 | `NEXT_PUBLIC_API_URL` | Base URL of the deployed CareSync API |
 | `NEXT_PUBLIC_GOOGLE_CLIENT_ID` | Google OAuth client id (same as server `GOOGLE_CLIENT_ID`) |
-| `NEXT_PUBLIC_IMGBB_KEY` | ImgBB key for profile photo uploads |
+| `IMGBB_API_KEY` | ImgBB key for uploads, server-side only via `/api/upload` |
 
 ## Deploy on Vercel
 1. Import the repo in Vercel (framework: Next.js).
