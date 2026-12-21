@@ -4,7 +4,7 @@
 
 - **Live site:** https://caresync-health.vercel.app
 - **Server repo:** https://github.com/SaifulIslam48/caresync-server
-- **Client repo:** https://caresync-client-topaz.vercel.app
+- **Client repo:** https://github.com/SaifulIslam48/caresync-client
 
 ## Key features
 - Animated hero slider with specialist search, department cards, featured doctors from MongoDB, how-it-works, trust metrics and testimonial slider
