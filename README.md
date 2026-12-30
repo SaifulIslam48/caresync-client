@@ -2,7 +2,7 @@
 
 **CareSync** is a role-based telehealth and specialist booking platform. Patients find verified doctors, pick guaranteed slots, pay with SSLCommerz and get consultations in person or online. Doctors manage schedules, queues, prescriptions and earnings. Admins verify doctors and audit the platform.
 
-- **Live site:** caresync-client-topaz.vercel.app
+- **Live site:** https://caresync-client-topaz.vercel.app
 - **Server repo:** https://github.com/SaifulIslam48/caresync-server
 - **Client repo:** https://github.com/SaifulIslam48/caresync-client
 
